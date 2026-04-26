@@ -1,1 +1,3 @@
-# capstone-pro-web-development
+# Oxc Types
+
+Typescript definitions for Oxc AST nodes.

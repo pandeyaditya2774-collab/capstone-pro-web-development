@@ -1,0 +1,70 @@
+{
+  "complaints": [
+    {
+      "id": 1,
+      "title": "Streetlight not working",
+      "category": "Electricity",
+      "area": "Sector 10",
+      "priority": "High",
+      "status": "Pending",
+      "description": "The streetlight near the market has not been working for 3 days.",
+      "citizen": "Aman Verma",
+      "date": "2026-04-20"
+    },
+    {
+      "id": 2,
+      "title": "Garbage overflow near park",
+      "category": "Sanitation",
+      "area": "Green Park",
+      "priority": "Medium",
+      "status": "In Progress",
+      "description": "Garbage bins are overflowing near the central park entrance.",
+      "citizen": "Riya Sharma",
+      "date": "2026-04-21"
+    },
+    {
+      "id": 3,
+      "title": "Water leakage on main road",
+      "category": "Water Supply",
+      "area": "Model Town",
+      "priority": "High",
+      "status": "Resolved",
+      "description": "Water pipeline leakage causing road blockage.",
+      "citizen": "Karan Singh",
+      "date": "2026-04-22"
+    },
+    {
+      "id": 4,
+      "title": "Traffic signal malfunction",
+      "category": "Traffic",
+      "area": "City Square",
+      "priority": "High",
+      "status": "Pending",
+      "description": "Traffic signal is blinking yellow continuously.",
+      "citizen": "Neha Gupta",
+      "date": "2026-04-23"
+    },
+    {
+      "id": 5,
+      "title": "Potholes after rainfall",
+      "category": "Roads",
+      "area": "Sector 7",
+      "priority": "Medium",
+      "status": "Pending",
+      "description": "Multiple potholes formed after recent rain.",
+      "citizen": "Vikas Arora",
+      "date": "2026-04-24"
+    },
+    {
+      "id": 6,
+      "title": "Public toilet requires cleaning",
+      "category": "Sanitation",
+      "area": "Bus Stand",
+      "priority": "Low",
+      "status": "In Progress",
+      "description": "Cleaning and maintenance required urgently.",
+      "citizen": "Simran Kaur",
+      "date": "2026-04-25"
+    }
+  ]
+}

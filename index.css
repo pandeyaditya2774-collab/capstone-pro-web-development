@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --soft: #334155;
+  --accent: #06b6d4;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.light {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --soft: #cbd5e1;
+  --accent: #0891b2;
+  --text: #0f172a;
+  --muted: #475569;
+}
+
+.dark {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --soft: #334155;
+  --accent: #06b6d4;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+}
+
+a {
+  text-decoration: none;
+}
+
+input,
+select,
+textarea {
+  color: #0f172a;
+}
+
+.recharts-tooltip-wrapper {
+  outline: none;
+}
